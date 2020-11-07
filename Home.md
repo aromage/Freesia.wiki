@@ -4,4 +4,4 @@
 
 
 
- 1. [TEST](./typescript/README.md)
+ 1. [[Test|test]]
