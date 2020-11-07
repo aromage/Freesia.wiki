@@ -19,8 +19,7 @@
 
 
 ### NPM 모듈 배포 실습 정리
-
-`npm install soomin`으로 현재 배포되어있는 모듈을 설치할 수 있습니다  
+  
 [npm publish][1]로 npm에 모듈 배포하는 법에 대하여  
 [npm publish 고려사항][2]  
 
@@ -32,10 +31,10 @@
 
 ```javascript
 {
-  "name": "soomin",  //이 이름을 통해 npm module 이 export됩니다
+  "name": "aromage",  //이 이름을 통해 npm module 이 export됩니다
   "version": "0.1.1", // publish마다 버전을 올려주어야 합니다
   "description": "practice for javascript UMD and npm distribution",
-  "main": "dist/soomin.js", //target js 경로
+  "main": "dist/index.js", //target js 경로
   "directories": {
     "example": "examples",
     "lib": "lib"
@@ -46,9 +45,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "http://10.217.66.21/sw_architecture_tf/javascript-study.git"
+    "url": "url"
   },
-  "author": "soomin",
+  "author": "aromage",
   "license": "MIT", //라이센스
   "engines": {
     "node": ">=0.10.3 <0.12", 
@@ -81,10 +80,10 @@
 
   
 ES6 import 환경의 경우  
-`import test from 'soomin';`  하여 사용할 수 있습니다  
+`import test from 'aromage';`  하여 사용할 수 있습니다  
 
 Global환경에서 적용하고 싶을 경우
-`<script src = "soomin.js의 location"></script>`  
+`<script src = "index.js의 location"></script>`  
 형식으로 사용할 수 있습니다
 
 
@@ -99,12 +98,12 @@ Webpack을 이용하여
 module.exports = {
     ...
     output: {
-        library: ['soomin', 'hello'],
+        library: ['aromage', 'hello'],
         libraryTarget: 'umd'
     }
     ...
 };
 ```
 로 빌드를 진행할 경우 알아서 webpack이 모듈들을 UMD로 감싸줍니다
-원하는 namespace 를 형성하여 umd형태로 export할 수 있습니다
+원하는 aromagespace 를 형성하여 umd형태로 export할 수 있습니다
 빌드 후 dist에 존재하는 js 코드를 npm으로 배포하면 됩니다
