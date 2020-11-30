@@ -65,11 +65,11 @@ hash 와의 가장 큰 차이점은 서버에서 서비스 할 경우, SPA이기
  * 새로고침(갱신) 없이 화면 전환이 가능하다.
  * base option에도 같은 방식으로 동작한다.(첫 번째 항목과 같음)
 
-### Vue.$route(불완전학습)
+### Vue.$route
 현재 활성화된 Route값. Read Only속성이다.  
 보통 query/param값에 접근을 위해 쓰인다. 
 
-### Vue.$router(불완전학습)
+### Vue.$router
 라우터 객체  
 보통 라우터 static method에 접근하기 위해 많이 쓰인다.
 
@@ -79,6 +79,8 @@ hash 와의 가장 큰 차이점은 서버에서 서비스 할 경우, SPA이기
 
 
 
-* route.fullPath에 대하여
+### `<router-view :key="$route.fullPath">`
+
+
 
 
