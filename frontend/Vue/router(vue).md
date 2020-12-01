@@ -45,7 +45,6 @@ default값은 `hash`이다.
 ```
 http://myurl.com/#/{myroutingaddress}
 ```
-> 궁금한 사항 : 위 hash모드는 URL hash를 이용해서 full URL을 시뮬레이팅 하기 때문에 페이지가 새로고침이 안된다고 한다. 정확히 무슨의미?
 
 `history`모드로 변경되면 다음과 같이 바뀐다
 ```
@@ -54,8 +53,6 @@ http://myurl.com/{myroutingaddress}
 > history mode는 history.pushState를 이용하여 페이지가 리로딩 되지 않게 한다    
 hash 와의 가장 큰 차이점은 서버에서 서비스 할 경우, SPA이기 때문에 `index.html` 파일 하나만 존재하여, root url외의 경로에서 404 에러가 발생한다는 점이다.  
 그렇기 때문에 서버에 하위 경로에 대하여 다시 index.html redirection을 해야 하며, 이렇게 설정한 경우 404오류없이 어떠한 url에서도 index로 돌아가기 때문에 404 경로또한 추가해 주어야 한다.
-
-> 여기서 궁금증. hash는 어떤 방식이기 때문에 서버 설정 없이도 spa에서 url mapping을 해주는건가...
 
 
 ### router-link
